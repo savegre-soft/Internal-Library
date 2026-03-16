@@ -1,0 +1,35 @@
+.fileupload {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.fileupload-label {
+  padding: 8px 12px;
+  border: 1px dashed #9ca3af;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+  background: #fafafa;
+}
+
+.fileupload-label:hover {
+  background: #f3f4f6;
+}
+
+.fileupload-label input {
+  display: none;
+}
+
+.fileupload-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.fileupload-list li {
+  font-size: 13px;
+  color: #374151;
+}

@@ -1,0 +1,25 @@
+.tabs {
+  width: 100%;
+}
+
+.tabs-header {
+  display: flex;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tabs-button {
+  padding: 10px 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.tabs-button.active {
+  border-bottom: 2px solid #2563eb;
+  font-weight: 500;
+}
+
+.tabs-content {
+  padding: 16px 0;
+}

@@ -1,0 +1,24 @@
+.datepicker {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.datepicker-label {
+  font-weight: 500;
+  color: #374151;
+}
+
+.datepicker-input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  transition: border 0.2s;
+}
+
+.datepicker-input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
