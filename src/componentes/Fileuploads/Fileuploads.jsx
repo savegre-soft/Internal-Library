@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./FileUpload.css";
+import "./Fileuploads.css";
 
 export default function FileUpload({
   label = "Subir archivo",

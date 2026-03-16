@@ -4,7 +4,7 @@ import "./App.css";
 // Importar todos los componentes
 import { Button } from "./componentes/Button";
 import { Card } from "./componentes/Card";
-import { Accordion } from "./componentes/Accordion";
+import { Accordion } from "./componentes/Accordion/Accordion";
 import { Avatar } from "./componentes/Avatar";
 import { Badge } from "./componentes/Badge";
 import { Banners } from "./componentes/Banners";
