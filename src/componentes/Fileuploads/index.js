@@ -1,1 +1,1 @@
-export { default } from "./Fileuploads";
+export { default } from "./Fileupload";

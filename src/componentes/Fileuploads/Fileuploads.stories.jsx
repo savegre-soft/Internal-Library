@@ -1,5 +1,5 @@
 import { useState } from "react";
-import FileUpload from "./FileUpload";
+import FileUpload from "./Fileupload";
 
 /**
  * @type {import('@storybook/react').Meta<typeof FileUpload>}
