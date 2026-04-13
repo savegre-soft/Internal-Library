@@ -1,4 +1,14 @@
-
+/**
+ * Button component for reusable UI actions.
+ *
+ * @component
+ * @param {Object} props - Component props
+ * @param {React.ReactNode} props.children - Content inside the button
+ * @param {"primary" | "secondary"} [props.variant="primary"] - Visual style of the button
+ * @param {() => void} [props.onClick] - Click event handler
+ *
+ * @returns {JSX.Element}
+ */
 export default function Button({ children, variant = "primary", onClick }) {
 
   const styles = {

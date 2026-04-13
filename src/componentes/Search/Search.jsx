@@ -1,6 +1,22 @@
 import { useState, useEffect } from "react";
 import "./Search.css";
 
+/**
+ * @typedef {"manual" | "dynamic"} SearchMode
+ */
+
+/**
+ * Search component with manual submit or debounced dynamic search.
+ *
+ * @component
+ * @param {Object} props - Component props
+ * @param {string} [props.placeholder="Search..."] - Placeholder text for the input
+ * @param {SearchMode} [props.mode="manual"] - Search mode ("manual" or "dynamic")
+ * @param {number} [props.debounce=400] - Debounce time in milliseconds (used in dynamic mode)
+ * @param {(value: string) => void} [props.onSearch] - Callback triggered when search is executed
+ *
+ * @returns {JSX.Element}
+ */
 export default function Search({
   placeholder = "Search...",
   mode = "manual", // "manual" | "dynamic"
@@ -9,6 +25,9 @@ export default function Search({
 }) {
   const [value, setValue] = useState("");
 
+  /**
+   * Handles debounced search in dynamic mode
+   */
   useEffect(() => {
     if (mode !== "dynamic") return;
 
@@ -20,8 +39,12 @@ export default function Search({
 
     return () => clearTimeout(timer);
 
-  }, [value]);
+  }, [value, mode, debounce, onSearch]);
 
+  /**
+   * Handles manual submit
+   * @param {React.FormEvent<HTMLFormElement>} e
+   */
   const handleSubmit = (e) => {
     e.preventDefault();
 
